@@ -5,7 +5,7 @@
  > `import java.io.*;`
 
  Java'da veri aktarım işlemleri, **karakter bazlı** ve **byte bazlı** olarak ikiye ayrilir.Karakter bazli aktarim islemi,verileri karakterler halinde ulaştırır ilgili yere **unicode**_(diğer alfabeleri destekleme)_ desteği vardır. Byte bazli aktarim isleminde ise karakter topluluklari halinde aktarim yapilir. Bu yontem karakter tabanliya gore performans oranı daha yuksektir.
- Karakter tabanlı verı ıletimi **Writer** ve **Reader **sınıfları ile yapılır. Bu sınıflarda kendi içinde sınıflara ayrılırlar.
+ Karakter tabanlı verı ıletimi **Writer** ve **Reader** sınıfları ile yapılır. Bu sınıflarda kendi içinde sınıflara ayrılırlar.
 > Reader:
 > *  InputStreamReader
 > *  BufferedReader
@@ -35,6 +35,8 @@
    `fileWriter.close();`  
  
 
- Burda fileWriter ile karakter karakter yazdırdık dosyamıza burda dat char dizisi türünde bir degişken  burda int tipinde verebiliyoruz aslinda doğru kullanim o şekildedir. **a ** yazilicaksa a'nin asci karşılıgını verirsek bunu o degerin karsılık geldiği karakteri dosyaya yazar. Bizim burda direk olarak karakter verebiliyoruz.
+ Burda **fileWriter** ile karakter karakter yazdırdık dosyamıza burda _dat_ char dizisi türünde bir degişken  burda **int** tipinde verebiliyoruz aslinda doğru kullanim o şekildedir. **A** yazilicaksa a'nin asci karşılıgını verirsek bunu o degerin karsılık geldiği karakteri dosyaya yazar. Bizim burda yaptığımız şey, asci değeri vermedik, karakter karşılığını yazdık.
+
+
 
  
